@@ -12,3 +12,4 @@ sub (){
     echo "$result"
 }
 
+function multiply() { echo $(($1 * $2)); }
